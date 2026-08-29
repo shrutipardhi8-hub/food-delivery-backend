@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": "usr_1787839329608",
+      "name": "Shruti",
+      "email": "shruti@example.com",
+      "password": "$2b$10$AyPkFZtEPGd1vNnm3BYwkOnl/1Q1nDsG8tQFwWEHCAwTjUz9c741i",
+      "role": "RESTAURANT_OWNER",
+      "createdAt": "2026-08-27T14:02:09.608Z"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest_1787840021906",
+      "ownerId": "usr_1787839329608",
+      "name": "Royal Spice Restaurant",
+      "description": "Best Biryani, Paneer & North Indian Thali",
+      "address": "FC Road, Deccan, Pune",
+      "phone": "9876543210",
+      "cuisine": "North Indian",
+      "createdAt": "2026-08-27T14:13:41.906Z"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "item_1787840257844",
+      "restaurantId": "rest_1787839329608",
+      "name": "Paneer Butter Masala",
+      "description": "Rich buttery tomato gravy with soft paneer cubes",
+      "category": "Main Course",
+      "price": 280,
+      "isAvailable": true
+    },
+    {
+      "id": "item_1787840259134",
+      "restaurantId": "rest_1787839329608",
+      "name": "Paneer Butter Masala",
+      "description": "Rich buttery tomato gravy with soft paneer cubes",
+      "category": "Main Course",
+      "price": 280,
+      "isAvailable": true
+    },
+    {
+      "id": "item_1787840286475",
+      "restaurantId": "rest_1787839329608",
+      "name": "Special Veg Dum Biryani",
+      "description": "Served with spicy Raita and Salan",
+      "category": "Biryani",
+      "price": 220,
+      "isAvailable": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1787840548465",
+      "customerId": "usr_1787839329608",
+      "restaurantId": "rest_1787839329608",
+      "items": [
+        {
+          "name": "Paneer Butter Masala",
+          "price": 280,
+          "quantity": 1
+        },
+        {
+          "name": "Special Veg Dum Biryani",
+          "price": 220,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 720,
+      "deliveryAddress": "Flat 302, Green Avenue, Pune",
+      "status": "PREPARING",
+      "createdAt": "2026-08-27T14:22:28.465Z",
+      "updatedAt": "2026-08-28T12:00:16.549Z"
+    }
+  ]
+}
